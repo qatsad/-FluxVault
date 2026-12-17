@@ -1,0 +1,6 @@
+{
+  "name": "FluxVault",
+  "description": "High-speed watermark-free social media video and photo downloader with batch queue, gallery sync, and offline media player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">FluxVault</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="brand_subtitle">Watermark-Free Media Engine</string>
+    <string name="paste_link_hint">Paste link from IG, X, TikTok, YT, Reddit…</string>
+    <string name="batch_links_hint">Paste multiple URLs (one per line)…</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_batch">Batch</string>
+    <string name="action_download">Download</string>
+    <string name="action_add_batch">Queue Batch</string>
+    <string name="action_clear">Clear</string>
+    <string name="watermark_free_label">No Watermark</string>
+    <string name="gallery_sync_label">Auto-Save Gallery</string>
+    <string name="empty_history_title">Your Offline Vault is Empty</string>
+    <string name="empty_history_subtitle">Paste or share any video or photo link from Instagram, X, TikTok, Pinterest, Facebook, YouTube, Reddit, or Snapchat to save it watermark-free.</string>
+    <string name="player_not_found">Offline media file could not be loaded.</string>
+</resources>
